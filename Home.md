@@ -9,7 +9,7 @@ Also, this wiki uses [Markdown](http://daringfireball.net/projects/markdown/). L
 Click the links below to jump to the desired topic.
 
 1. ## [User's Guide](Users_Guide)
-    1. ### [Installation Guide](Installation_Guide)
+    1. ### [Installation Guide](LCA-Sync-Installation-Guide)
     2. ### [Getting Started](Getting_Started)
     3. ### [Menu Bar](Menu_Bar)
     4. ### [Application Tabs](Application_Tabs)
