@@ -19,7 +19,7 @@ Click the links below to jump to the desired topic.
         4. #### [Data Page](Data_Page)
 2. ## [Programmer's Guide](Programmers_Guide) 
     1. ### [Windows Application](Windows_Application)
-        1. ### [Overview of Classes](Overview_of_Classes)
+        1. ### [Overview of Classes](Overview-of-Classes)
             1. #### [Form1](Form1)
             2. #### [SerialInterface](SerialInterface)
             3. #### [ArduinoBoard](ArduinoBoard)
