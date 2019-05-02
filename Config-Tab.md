@@ -7,5 +7,5 @@ The Config tab allows the user to edit the test configuration which is stored in
 * Edit Test Duration (between 0? seconds and 3 days)
 * Edit Start Delay (none, one minute, or three minutes)
 * Synchronize ChronoDot Real-Time Clock (RTC) 
-* * Use System Time and Date 
-* * Use Custom Time and Date (not implemented yet) 
+  * Use System Time and Date 
+  * Use Custom Time and Date (not implemented yet) 
