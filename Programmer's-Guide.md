@@ -1,7 +1,7 @@
 This will serve as a guide to understanding the layout of our code and how it works. 
 Any future programmers can start here to understand our work. 
 
-1. ### [[Windows Application]]
+1. ### [[LCA Sync]]
     1. ### [[Overview of Classes]]
         1. #### [[Main]]
         2. #### [[SerialInterface]]
