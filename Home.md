@@ -17,7 +17,7 @@ Click the links below to jump to the desired topic.
         2. #### [Config Tab](Config-Tab)
         3. #### [Sensors Tab](Sensors-Tab)
         4. #### [Data Tab](Data-Tab)
-2. ## [Programmer's Guide](Programmers-Guide) 
+2. ## [Programmer's Guide](Programmer's-Guide) 
     1. ### [Windows Application](Windows-Application)
         1. ### [Overview of Classes](Overview-of-Classes)
             1. #### [Main](Main)
