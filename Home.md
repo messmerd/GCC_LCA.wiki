@@ -8,8 +8,8 @@ Also, this wiki uses [Markdown](http://daringfireball.net/projects/markdown/). L
 
 Click the links below to jump to the desired topic.
 
-1. ## [[User's Guide]]
-    1. ### [Installation Guide](LCA-Sync-Installation-Guide)
+1. ## [[LCA Sync User's Guide]]
+    1. ### [[LCA Sync Installation Guide]]
     2. ### [[Getting Started]]
     3. ### [[Menu Bar]]
     4. ### [[Application Tabs]]
@@ -18,13 +18,13 @@ Click the links below to jump to the desired topic.
         3. #### [[Sensors Tab]]
         4. #### [[Data Tab]]
 2. ## [[Programmer's Guide]]
-    1. ### [[Windows Application]]
+    1. ### [[LCA Sync]]
         1. ### [[Overview of Classes]]
             1. #### [[Main]]
             2. #### [[SerialInterface]]
             3. #### [[ArduinoBoard]]
             4. #### [[Other Classes]]
-        2. ### [Program Specific Conventions]]
+        2. ### [[Program Specific Conventions]]
 
         3. ### [[Dependencies]]
 
