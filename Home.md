@@ -1,6 +1,6 @@
 # Grove City College - Low-Cost Array
 
-This is the wiki for the GCC LCA arduino files and Windows LCA Sync Application.
+This is the wiki for the GCC LCA Arduino prototypes' source code and the LCA Sync Windows application.
 
 Also, this wiki uses [Markdown](http://daringfireball.net/projects/markdown/). Look [here for a quick syntax guide](https://guides.github.com/features/mastering-markdown/).
 
