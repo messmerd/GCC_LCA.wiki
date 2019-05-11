@@ -11,5 +11,5 @@ And this page serves to walk you through that installation process to make it ev
 2. Extract the .zip file 
 3. Navigate to _GCC_LCA/LCA_SYNC/LCA_SYNC_Installer/Release/_ 
 4. Run _setup.exe_ 
-5. Follow instructions given by the installer. It may require you to download and install a particular version of Microsoft's .NET Framework before you can precede with installation. 
+5. Follow instructions given by the installer. It may require you to download and install a particular version of Microsoft's .NET Framework before you can precede with the installation. 
 6. And that's it! Note: The installer doesn't create a desktop shortcut, so you will have to create one yourself if you want one. 
