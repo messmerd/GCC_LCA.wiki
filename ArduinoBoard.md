@@ -58,10 +58,6 @@ This method is currently a placeholder, but it could return a recommended timeou
 
 ### `string BytesToString(List<byte> bytes)` 
 
-### `string BytesToString(object bytes)` 
-
-### `string BytesToString(byte[] bytes)`
-
 ### `List<byte> StringToBytes(string str)` 
 
 ### `override bool Equals(object obj)`
